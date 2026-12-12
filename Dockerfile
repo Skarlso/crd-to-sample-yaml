@@ -1,4 +1,4 @@
-FROM golang:1.27.4-alpine as build
+FROM golang:1.27.5-alpine as build
 RUN apk add -u git
 WORKDIR /app
 COPY . .
